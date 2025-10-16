@@ -1,0 +1,33 @@
+/* estilos.css */
+
+/*
+ * 1. Cambia el color de solo los párrafos que están dentro del div
+ * Se usa el selector descendente (espacio) para aplicar la regla
+ * a cualquier elemento <p> que sea descendiente de un elemento <div>.
+ */
+div p {
+    color: blue;
+}
+
+/* ---------------------------------------------------------------------- */
+
+/*
+ * 2. Cambia el color del párrafo que está inmediatamente después del h2
+ * Se usa el selector de hermano adyacente (+) para aplicar la regla
+ * solo al <p> que sigue inmediatamente a un <h2>.
+ */
+h2 + p {
+    color: green;
+}
+
+/* ---------------------------------------------------------------------- */
+
+/*
+ * 3. Cambia el color de todos los párrafos que siguen a un h2
+ * Se usa el selector de hermano general (~) para aplicar la regla
+ * a todos los elementos <p> que son hermanos y vienen después de un <h2>.
+ * (Nota: Esta regla puede sobrescribir la regla 2 en los elementos que cumplan ambas).
+ */
+h2 ~ p {
+    color: purple;
+}
