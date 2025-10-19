@@ -1,0 +1,38 @@
+
+.lista-tareas {
+    list-style: none;
+    padding-left: 0;
+    width: 300px;
+}
+.lista-tareas li {
+    padding: 8px;
+    margin-bottom: 2px;
+}
+
+.lista-tareas li:nth-child(even) {
+    background-color: #cccccc;
+}
+
+.lista-tareas li::before {
+    content: "==> ";
+    font-weight: bold;
+    color: #444;
+}
+
+.lista-tareas li:hover {
+    cursor: pointer;
+    background-color: #eeeeee; /* Gris claro */
+}
+
+.lista-tareas li[data-estado="hecha"] {
+   
+    text-decoration: line-through;
+    opacity: 0.7;
+}
+
+.lista-tareas li[data-estado="hecha"]::after {
+    content: " \\/";
+    font-weight: bold;
+    color: darkgreen;
+    margin-left: 5px;
+}

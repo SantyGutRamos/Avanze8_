@@ -1,0 +1,23 @@
+
+.favlist a {
+    text-decoration: none; 
+    padding: 5px;
+    display: inline-block;
+}
+.favlist a:link {
+    color: green;
+    background-color: #e6ffe6;
+}
+.favlist a:visited {
+    color: purple;
+    background-color: #f3e6ff;
+}
+
+.favlist a:hover {
+    color: red;
+    background-color: #ffcccc;
+}
+.favlist a:active {
+    color: orange;
+    background-color: #ffebcc; 
+}
